@@ -20,6 +20,9 @@ Those who do not dream stop, but those who dream reach the end, no matter how di
 | 4 | Focus | Execution | 
 | 5 | Deliberative | Execution |
 
+### Models  
+2026 | Korean-Specialized Foundation Model Eunyul(은율)(https://huggingface.co/aiax-labs/Eunyul-8B-Base)  
+
 ### Career History
 2019 | Naver Knowledge-iN Expert Activity (Top 0.0372% / Top 50,000 People)  
 2021 | High school student, library club activities and invention club activities  
