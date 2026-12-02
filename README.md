@@ -87,6 +87,7 @@ Those who do not dream stop, but those who dream reach the end, no matter how di
 2026 | October 16, 2026: Acquired and began operating an ASN (AS218376) (https://bgp.tools/as/218376)  
 2026 | Presentation at CICS'26 Conference on Information and Control, Eunyul - A Study on Building a Korean-Specialized Foundation Language Model / First Author (26.11.12) (https://drive.google.com/file/d/1G_5m_OK_svHJxkt54yQBYy4dYrK4Fg81/view)    
 2026 | Presentation at CICS'26 Conference on Information and Control, Analysis and Mitigation of Sentence-Level Repetition Loops in Supervised Fine-Tuning of a Lightweight Korean Language Model (Second Author) / Co-author (@flymong27) (26.11.12) (https://drive.google.com/file/d/1G_5m_OK_svHJxkt54yQBYy4dYrK4Fg81/view)  
+2026 | Development and release of Eunyul 8B, a proprietary foundation language model specialized for the Korean language (https://github.com/aiax-research/Eunyul-8B-Base, https://huggingface.co/aiax-labs/Eunyul-8B-Base)  
 
 ## Email
 aurora@artsnoa.com  
