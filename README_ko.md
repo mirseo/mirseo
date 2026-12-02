@@ -20,7 +20,7 @@ Network : AS218376
 | 5 | 심사숙고 (Deliberative) | 실행력 (Execution) |
 
 ### 모델
-2026 | 한국어 특화 자체 파운데이션 언어모델 Eunyul (은율) (https://huggingface.co/aiax-labs/Eunyul-8B-Base)  
+2026 | 한국어 특화 자체 파운데이션 언어모델 Eunyul-8B (은율) (https://huggingface.co/aiax-labs/Eunyul-8B-Base)  
 
 ### 이력
 2019 | Naver 지식-iN 엑스퍼트 활동 (Top 0.0372% 이내 / 상위 5만명)  
