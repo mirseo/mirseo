@@ -90,6 +90,7 @@ Network : AS218376
 2026 | CICS'26 정보 및 제어 학술대회 논문 발표, 은율 - 한국어 8B 파운데이션 언어 모델 구축에 관한 연구 / 제1 저자 (26.11.12) (https://drive.google.com/file/d/1G_5m_OK_svHJxkt54yQBYy4dYrK4Fg81/view)  
 2026 | CICS'26 정보 및 제어 학술대회 논문 발표, 한국어 특화 경량 언어 모델에서 SFT 문장 단위 반복 루프의 분석과 완화 방안 (제2 저자) / 공동 저자 (@flymong27) (26.11.12) (https://drive.google.com/file/d/1G_5m_OK_svHJxkt54yQBYy4dYrK4Fg81/view)  
 2026 | 한국어 특화 자체 파운데이션 언어모델 Eunyul(은율) 8B 개발 및 공개 (https://huggingface.co/aiax-labs/Eunyul-8B-Base, https://github.com/aiax-research/Eunyul-8B-Base)   
+2026 | 등록번호 10-3058843-0000 대한민국, Method for managing works by applying NFT to collaboration with novel creation 정식 특허 등록 (DOI : https://doi.org/10.8080/1020240031519)  
 
 ## 이메일
 aurora@artsnoa.com   
