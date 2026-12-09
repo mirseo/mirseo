@@ -92,6 +92,7 @@ Those who do not dream stop, but those who dream reach the end, no matter how di
 2026 | Presentation at CICS'26 Conference on Information and Control, Analysis and Mitigation of Sentence-Level Repetition Loops in Supervised Fine-Tuning of a Lightweight Korean Language Model (Second Author) / Co-author (@flymong27) (26.11.12) (https://drive.google.com/file/d/1G_5m_OK_svHJxkt54yQBYy4dYrK4Fg81/view)  
 2026 | Development and release of Eunyul 8B, a proprietary foundation language model specialized for the Korean language (https://github.com/aiax-research/Eunyul-8B-Base, https://huggingface.co/aiax-labs/Eunyul-8B-Base)  
 2026 | Registered Patent No. 10-3058843-0000 (Republic of Korea): Method for managing works by applying NFTs to collaborative creative projects (DOI: https://doi.org/10.8080/1020240031519)  
+2026 | Winner of the Best Paper Award at the CICS'26 Conference on Information and Control: Eunyul - A Study on Building a Korean-Specialized Foundation Language Model  
 
 ## Email
 aurora@artsnoa.com  
